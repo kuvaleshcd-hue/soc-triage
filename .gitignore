@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+backend/venv/
+backend/data/models/
+frontend/node_modules/
+frontend/dist/
+.DS_Store
+*.joblib
